@@ -1,0 +1,74 @@
+% !TEX program = xelatex
+\documentclass[10pt]{beamer}
+% \usetheme{Madrid}
+\usetheme{Warsaw}
+
+\usecolortheme{default}
+\usepackage[UTF8]{ctex} % Support for Chinese characters
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\title{Weekly Meeting}
+\subtitle{}
+\author{}
+\institute{}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Agenda}
+  \tableofcontents
+\end{frame}
+
+\section{Highlights}
+
+\begin{frame}{Key Points}
+  \begin{itemize}
+    \item Milestone 1
+    \item Milestone 2
+    \item Milestone 3
+  \end{itemize}
+\end{frame}
+
+\section{Data Snapshot}
+
+\begin{frame}{Metrics Overview}
+  \begin{columns}[t]
+    \column{0.5\textwidth}
+      \begin{itemize}
+        \item Key observation A
+        \item Key observation B
+        \item Key observation C
+      \end{itemize}
+    \column{0.5\textwidth}
+      \begin{block}{Sample Table}
+        \begin{tabular}{lcc}
+          \toprule
+          Metric & Value A & Value B \\
+          \midrule
+          Case 1 & 0.0 & 0.0 \\
+          Case 2 & 0.0 & 0.0 \\
+          \bottomrule
+        \end{tabular}
+      \end{block}
+  \end{columns}
+\end{frame}
+
+\section{Wrap Up}
+
+% \begin{frame}{Summary \& Q\&A}
+%   \begin{itemize}
+%     \item Weekly summary
+%     \item Next-step checklist
+%   \end{itemize}
+%   \vfill
+%   \centering
+%   \Large Q \& A
+% \end{frame}
+
+\end{document}
